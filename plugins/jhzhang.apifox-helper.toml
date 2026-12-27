@@ -52,6 +52,6 @@ package = "https://github.com/jhzhang09/apifox-helper-openidea/releases/download
 sha256 = "e11c71b32de7623d44c68b7de5af6d9095bc8fde433875e6a7beadf89455d80e"
 
 [[versions]]
-version = "0.1.31"
-package = "https://github.com/jhzhang09/apifox-helper-openidea/releases/download/v0.1.31/jhzhang.apifox-helper-0.1.31.oiplugin"
-sha256 = "a7510ec42f413abf4de9f915d5956fd740666a16aac04b9feee889f75cb5797f"
+version = "0.1.32"
+package = "https://github.com/jhzhang09/apifox-helper-openidea/releases/download/v0.1.32/jhzhang.apifox-helper-0.1.32.oiplugin"
+sha256 = "2e5f969861ac94fbd1da50d1dceeb5f3945aec856a6cfb4717bee811deb2a629"
