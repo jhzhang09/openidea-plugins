@@ -133,3 +133,23 @@ sha256 = "4459a1c02854d1ec2a6bd0039059f0564cc030455bddbd6c14a1fac90bd2f6e6"
 version = "0.7.43"
 package = "https://github.com/allon2/mybatis-helper/releases/download/v0.7.43/allon2.mybatis-helper-0.7.43.oiplugin"
 sha256 = "4be4c5f15b0fcd472d9fbbb29e057c6ac793cce53f40305ff7e650791493ebeb"
+
+# 0.7.44 resolves issue #11 (a bare <include refid> — also a bare
+# resultMap=/extends=/select= id — whose target lives in another file of the
+# same namespace now jumps there: the generator layout splits a namespace
+# over mapper/Foo.xml plus a hand-written mapper/extend/Foo.xml, and the
+# extension's bare refid used to look in its own file only) and issue #10
+# (#{…} placeholders in a mapper XML's statements navigate: #{id} to the
+# method's @Param/parameter, a dotted #{user.name} to the field of the
+# parameter's type, a bare value on a parameterType statement to the PO's
+# field; each placeholder's line gets the gutter arrow). The namespace
+# lookups log at info level now — debug never reached the IDE's log file,
+# which cost issue #7's first two rounds a day apiece — and activate()
+# writes one startup info line, so a "no arrows" report is a log grep away;
+# the READMEs gained a bilingual troubleshooting section ordering the known
+# causes, including a root repository's .gitignore covering nested git
+# repositories (host-side improvement tracked upstream, openidea#14456).
+[[versions]]
+version = "0.7.44"
+package = "https://github.com/allon2/mybatis-helper/releases/download/v0.7.44/allon2.mybatis-helper-0.7.44.oiplugin"
+sha256 = "ed0bb65542951471c90a588d20d56c7a41585e589649f207170efa6351e76d70"
