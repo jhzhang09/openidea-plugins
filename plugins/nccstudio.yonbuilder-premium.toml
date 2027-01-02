@@ -5,3 +5,8 @@ suggest = [".classpath"]
 version = "0.8.1"
 package = "https://github.com/shadowslei/yonbip_openidea_plugin/releases/download/0.8.1/nccstudio.yonbuilder-premium-0.8.1.oiplugin"
 sha256 = "1574fac8f3b8c2497a612b5daadf025e033d541e5b7f4bcb5da5abcdaa872118"
+
+[[versions]]
+version = "0.8.4"
+package = "https://github.com/shadowslei/yonbip_openidea_plugin/releases/download/0.8.4/nccstudio.yonbuilder-premium-0.8.4.oiplugin"
+sha256 = "9499d131992d62efa1abdc059a1fe100610cb4a5db92f9b79dde2f2327790dd7"
